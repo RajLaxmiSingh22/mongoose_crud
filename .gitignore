@@ -1,0 +1,17 @@
+DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Environment Variables & Secrets ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# --- Node.js / JavaScript Packages ---
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp*
